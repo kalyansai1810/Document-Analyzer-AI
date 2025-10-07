@@ -1,0 +1,7 @@
+{
+  "name": "Document Analyzer AI",
+  "description": "An application that uses AI to extract detailed information from uploaded documents, images, or camera scans.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
